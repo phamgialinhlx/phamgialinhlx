@@ -1,16 +1,19 @@
+
 # Hi there 👋 I'm Linh Pham
 
 ## 🛠️ Tech Interests
+
 - AI Systems
 - DevOps / Operations
 - Docker & Cloud Infrastructure
 
-
 ## 🤝 Contributed To
 
-[![vectorize-io/hindsight](https://img.shields.io/badge/vectorize--io%2Fhindsight-%E2%AD%90%2062.7k-blue?style=flat-square&logo=github)](https://github.com/vectorize-io/hindsight)
+[![vectorize-io/hindsight](https://img.shields.io/github/stars/vectorize-io/hindsight?style=flat-square&logo=github&label=vectorize-io%2Fhindsight&color=blue)](https://github.com/vectorize-io/hindsight)
 
-[![langchain-ai/deepagents](https://img.shields.io/badge/langchain--ai%2Fdeepagents-%E2%AD%90%2031.5k-blue?style=flat-square&logo=github)](https://github.com/langchain-ai/deepagents)
+[![langchain-ai/deepagents](https://img.shields.io/github/stars/langchain-ai/deepagents?style=flat-square&logo=github&label=langchain-ai%2Fdeepagents&color=blue)](https://github.com/langchain-ai/deepagents)
+
+[![cheaper-inference/OmniRoute](https://img.shields.io/github/stars/cheaper-inference/OmniRoute?style=flat-square&logo=github&label=cheaper-inference%2FOmniRoute&color=blue)](https://github.com/cheaper-inference/OmniRoute)
 
 ## 🐍 Contribution Snake
 
